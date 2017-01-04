@@ -1,0 +1,21 @@
+###import Parrot Drone to Unreal:
+download https://github.com/orig74/wiki_data/raw/master/drone_lab/parrot.tgz  
+
+
+cd to your project directory  
+> cd [your project dir]/Content  
+
+
+extract the parrot files:  
+> tar xvzf [download path]/parrot.tgz  
+
+Open The project  
+Under Content->parrot you should see parrot Drone  
+Drag The Drone into the Viewport window.
+
+### setup drone cameras
+Open the project in unreal engine editor.  
+under the modes tab search for Scene Capture 2D.  
+Drag it to the viewport window near the Parot Drone
+Under World Outliner Tab Drag the SceneCapture2D2 to be under the parrot_drone actor. (this is importent that the camera coordinates will be relative to the drone!)
+
