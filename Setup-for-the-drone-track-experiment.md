@@ -15,7 +15,10 @@ Drag The Drone into the Viewport window.
 
 ### setup drone cameras
 - Open the project in unreal engine editor.  
+
 under the modes tab search for Scene Capture 2D.  
 - Drag it to the viewport window near the Parot Drone
 - Under World Outliner Tab Drag the SceneCapture2D2 to be under the parrot_drone actor. (it is importent that the camera coordinates will be relative to the drone!)
-
+- Select The SceneCapture2D object
+- Scale The Camera to smaller size in the Details Tab under Transform. also unchecked Visable under rendering
+- Under Details SceneCapture DoubleClick on Texture Target
