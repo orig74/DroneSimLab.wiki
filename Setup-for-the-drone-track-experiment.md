@@ -21,5 +21,10 @@ under the modes tab search for Scene Capture 2D.
 - Under World Outliner Tab Drag the SceneCapture2D2 to be under the parrot_drone actor. (it is importent that the camera coordinates will be relative to the drone!)
 - Select The SceneCapture2D object
 - Scale The Camera to smaller size in the Details Tab under Transform. also unchecked Visable under rendering
-- Under Details SceneCapture Select Create New: Render Target 
+- Under Details SceneCapture Select Create New Asset: Render Target 
 ![](https://raw.githubusercontent.com/orig74/wiki_data/master/drone_lab/create_SceneCapture2d.png)
+- give it A name and save.
+- DClick on The texture Target Image
+- under Texture Render Target 2D set the Size X and Y to be 1024X1024 Respectively
+- Uncheck the HDR box
+
