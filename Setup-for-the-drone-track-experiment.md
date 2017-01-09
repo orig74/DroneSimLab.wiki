@@ -29,3 +29,4 @@ under the modes tab search for Scene Capture 2D.
 - under Texture Render Target 2D set the Size X and Y to be 1024X1024 Respectively
 - Uncheck the HDR box
 ![](https://github.com/orig74/wiki_data/blob/master/drone_lab/texturerender2dsetup1.png?raw=true)
+![](https://github.com/orig74/wiki_data/blob/master/drone_lab/scene_capture_2d_settings?raw=true)
