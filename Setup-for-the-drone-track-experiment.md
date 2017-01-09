@@ -12,6 +12,7 @@ extract the parrot files:
 Open The project  
 Under Content->parrot you should see parrot Drone  
 Drag The Drone into the Viewport window.
+Important! Set the property of the Details->Transform to Mobility  
 
 ### setup drone cameras
 - Open the project in unreal engine editor.  
