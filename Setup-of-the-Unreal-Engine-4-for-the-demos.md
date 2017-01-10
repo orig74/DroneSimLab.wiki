@@ -31,3 +31,8 @@ under the modes tab search for Scene Capture 2D.
 ![](https://github.com/orig74/wiki_data/blob/master/drone_lab/texturerender2dsetup1.png?raw=true)
 These are my settings for working SceneCapture2D  
 ![](https://github.com/orig74/wiki_data/blob/master/drone_lab/scene_capture_2d_settings?raw=true)
+
+### Additional settings for the px4_gazebo:  
+![](https://github.com/orig74/wiki_data/blob/master/drone_lab/scenecapture2d_depth.png?raw=true)
+![](https://github.com/orig74/wiki_data/blob/master/drone_lab/scenecapture2d_down.png?raw=true)
+![](https://github.com/orig74/wiki_data/blob/master/drone_lab/content_browser.png?raw=true)
