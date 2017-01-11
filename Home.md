@@ -46,7 +46,7 @@ You will see the PyServer, plugin check the Enabled checkbox
 Close the window  
 Click on the PyServer Button  
 
-if all goes well you should see something like this:  
+if all goes well you should see a PyServer button in the toolbar and a PyServerTickActor in the World outliner pane:  
 ![](https://github.com/orig74/wiki_data/blob/master/drone_lab/plugin_setup.png?raw=true)
 
 
