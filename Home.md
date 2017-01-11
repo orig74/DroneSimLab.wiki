@@ -39,7 +39,12 @@ update the PROJECT_FILES_DIR in the file dockers/unreal_engine_4/run_image.sh th
 - Clone UE4PyServer to that dir  
 > cd /project_files/[YOUR PROJECT NAME]/Plugins  
 > git clone https://github.com/orig74/UE4PyServer.git  
-- Enable the Plugin 
+- Enable the Plugin (if it is not enabled meanning you dont see a PyServer Button):  
+Goto Edit->Plugins  
+under the plugins pane chose Project->Other  
+You will see the PyServer, plugin check the Enabled checkbox  
+Close the window  
+Click on the PyServer Button  
 
 ### Adding KiteDemo Assets (or any other assets) in unreal engine 4 
 for the kite demo assets, I used Windows machine to download the kitedemo assets and the compiled the directory to the Content directory in the project.
