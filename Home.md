@@ -17,8 +17,11 @@ The docker images are in the dockers directory. In each directory, there is a bu
 The unreal_engine_4 is a special case please look at the next section.
 
 ### Setup UnrealEngine
-to compile the unreal engine you will need a git access to the unreal engine. please open an account. 
-the build script will try to access the unreal engine git repository
+- to compile the unreal engine you will need a git access to the unreal engine. please open an account. the build script will try to access the unreal engine git repository
+- after successfully bulding the unreal docker image you will need to run the image: 
+> ./run_image
+
+* the unreal docker image is the only image that keeps the container after exiting.  
 
 ### Adding KiteDemo Assets (or any other assets) in unreal engine 4 
 for the kite demo assets, I used Windows machine to download the kitedemo assets and the compiled the directory to the Content directory in the project.
