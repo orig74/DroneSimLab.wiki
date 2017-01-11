@@ -34,11 +34,11 @@ update the PROJECT_FILES_DIR in the file dockers/unreal_engine_4/run_image.sh th
 - Create a project under /project_files/[YOUR PROJECT NAME] (project_files is the directory shared by docker) 
 - Add an empty c++ class so the project will be a code project 
 - Close the project 
-- In the project dir, create Plugins dir e.g. 
-> mkdir /project_files/[YOUR PROJECT NAME]/Plugins 
-- Clone UE4PyServer to that dir 
-> cd /project_files/[YOUR PROJECT NAME]/Plugins 
-> git clone https://github.com/orig74/UE4PyServer.git 
+- In the project dir, create Plugins dir e.g.  
+> mkdir /project_files/[YOUR PROJECT NAME]/Plugins   
+- Clone UE4PyServer to that dir  
+> cd /project_files/[YOUR PROJECT NAME]/Plugins  
+> git clone https://github.com/orig74/UE4PyServer.git  
 - Enable the Plugin 
 
 ### Adding KiteDemo Assets (or any other assets) in unreal engine 4 
