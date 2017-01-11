@@ -5,8 +5,8 @@ contact me:
 oga13@uclive.ac.nz
 
 ### prerequisiste
-- tmux, docker , Nvidia card! 
-for ubuntu: 
+- tmux, docker > 1.9, Nvidia card!  
+for ubuntu:  
 > apt-get install tmux docker.io 
 
 ### setup
