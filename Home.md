@@ -6,9 +6,6 @@ This Wiki Is Under Construction....
 for ubuntu: 
 > apt-get install tmux docker.io 
 
-- UE4Pyserver
-Follow installation instructions of [UE4Pyserver](https://github.com/orig74/UE4PyServer) 
-
 ### setup
 - Clone DronLab
 git clone --recursive https://github.com/orig74/DroneLab.git
@@ -23,6 +20,9 @@ in the file run_image.sh and run_instance.sh change PROJECT_FILES_DIR to the pat
 > ./run_image
 
 * the unreal docker image is the only image that keeps the container after exiting.  
+
+- UE4Pyserver
+Follow installation instructions of [UE4Pyserver](https://github.com/orig74/UE4PyServer) 
 
 ### Adding KiteDemo Assets (or any other assets) in unreal engine 4 
 for the kite demo assets, I used Windows machine to download the kitedemo assets and the compiled the directory to the Content directory in the project.
