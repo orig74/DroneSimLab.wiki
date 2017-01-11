@@ -1,5 +1,8 @@
 Welcome to the DroneLab wiki!
 This Wiki Is Under Construction....
+### need help? / want to help?
+contact me:  
+oga13@uclive.ac.nz
 
 ### prerequisiste
 - tmux, docker , Nvidia card!  
