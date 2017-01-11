@@ -46,6 +46,10 @@ You will see the PyServer, plugin check the Enabled checkbox
 Close the window  
 Click on the PyServer Button  
 
+if all goes well you should see something like this:  
+![](https://raw.githubusercontent.com/orig74/wiki_data/master/drone_lab/plugin_setup.png)
+
+
 ### Adding KiteDemo Assets (or any other assets) in unreal engine 4 
 for the kite demo assets, I used Windows machine to download the kitedemo assets and the compiled the directory to the Content directory in the project.
 
