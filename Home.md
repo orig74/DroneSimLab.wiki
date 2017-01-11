@@ -47,7 +47,7 @@ Close the window
 Click on the PyServer Button  
 
 if all goes well you should see something like this:  
-![](https://raw.githubusercontent.com/orig74/wiki_data/master/drone_lab/plugin_setup.png)
+![](https://github.com/orig74/wiki_data/blob/master/drone_lab/plugin_setup.png?raw=true)
 
 
 ### Adding KiteDemo Assets (or any other assets) in unreal engine 4 
