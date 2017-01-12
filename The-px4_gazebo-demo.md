@@ -15,8 +15,9 @@ The outer tnux is 2 contain 2 windows 0 & 1 and controled by ctrl-B
 ## the drone inner tmux
 It contain the following panes to see thair number press: ctrl-a q
 0 - running the main ros demo  
-1 - running unreal_sensor_receiver    
-2 - running a listener for udp castum position packets and published the to the unreal engine plugin  
-3 - running gazebo simulation of the quad copter
-4 - running roscore  
-5 - running mavros  
+1 - running ue4_bridge - this biridge publish the unreal engine video as ROS Images 
+2 - running a ROS image_viewer   
+3 - running a listener for udp castum position packets and published the to the unreal engine plugin  
+4 - running gazebo simulation of the quad copter
+5 - running roscore  
+6 - running mavros  
