@@ -16,16 +16,16 @@ Here is a link to the youtube video to see how it is done:
 
 ## The simulation window 
 The simulation window is a tmux in tmux windows.  
-The outer tnux is 2 contain 2 windows 0 & 1 and controled by ctrl-B  
-0 - drone inner tmux controled by ctrl-A  
+The outer tnux is 2 contain 2 windows 0 & 1 and controlled by ctrl-B  
+0 - drone inner tmux controlled by ctrl-A  
 1 - unreal window  
 
 ## the drone inner tmux
 It contain the following panes to see thair number press: ctrl-a q
 0 - running the main ros demo  
-1 - running ue4_bridge - this biridge publish the unreal engine video as ROS Images  
+1 - running ue4_bridge - this bridge publish the unreal engine video as ROS Images  
 2 - running a ROS image_viewer   
-3 - running a listener for udp castum position packets and published the to the unreal engine plugin  
+3 - running a listener for udp castom position packets and published the to the unreal engine plugin  
 4 - running gazebo simulation of the quad copter  
 5 - running roscore  
 6 - running mavros  
