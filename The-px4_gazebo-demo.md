@@ -21,7 +21,7 @@ The outer tnux is 2 contain 2 windows 0 & 1 and controlled by ctrl-B
 1 - unreal window  
 
 ## the drone inner tmux
-It contain the following panes to see thair number press: ctrl-a q
+It contain the following panes to see thair number press: ctrl-a q  
 0 - running the main ros demo  
 1 - running ue4_bridge - this bridge publish the unreal engine video as ROS Images  
 2 - running a ROS image_viewer   
