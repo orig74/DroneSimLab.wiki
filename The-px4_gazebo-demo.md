@@ -10,6 +10,8 @@ Press Play in the unreal engine editor
 Goto the tmux main window and press ENTER (in tmux pane 0)  
 Goto to the unreal engine editor (the unreal engine needs to be in focus during the simulation)  
 
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/uSEW7nmyeJs/0.jpg)](https://www.youtube.com/watch?v=uSEW7nmyeJs)
+
 ## The simulation window 
 The simulation window is a tmux in tmux windows.  
 The outer tnux is 2 contain 2 windows 0 & 1 and controled by ctrl-B  
