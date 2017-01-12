@@ -18,6 +18,6 @@ It contain the following panes to see thair number press: ctrl-a q
 1 - running ue4_bridge - this biridge publish the unreal engine video as ROS Images  
 2 - running a ROS image_viewer   
 3 - running a listener for udp castum position packets and published the to the unreal engine plugin  
-4 - running gazebo simulation of the quad copter
+4 - running gazebo simulation of the quad copter  
 5 - running roscore  
 6 - running mavros  
