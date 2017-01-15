@@ -19,8 +19,9 @@ In the file run_image.sh and run_instance.sh change PROJECT_FILES_DIR to the pat
 
 ### Setup UnrealEngine
 - To compile the unreal engine you will need a git access to the Unreal engine. Please open an account. the build script will try to access the unreal engine git repository
-- after successfully building the unreal docker image you will need to run the image: 
-update the PROJECT_FILES_DIR in the file dockers/unreal_engine_4/run_image.sh this is the path where you unreal engine projects will be (if this path does not exist yet, please create it). 
+
+- after successfully building the unreal docker image you will need to run the image:  
+update the PROJECT_FILES_DIR in the file dockers/unreal_engine_4/run_image.sh this is the path where you unreal engine projects will be (if this path does not exist yet, please create it).  
 > ./run_image.sh
 
 (the unreal docker image is the only image that keeps the container after exiting.) 
