@@ -1,4 +1,4 @@
-Welcome to the DroneLab wiki!
+Welcome to the DroneSimLab wiki!
 This Wiki Is Under Construction....
 ### need help? / want to help?
 contact me: 
@@ -11,7 +11,7 @@ for ubuntu:
 
 ### setup
 - Clone DronLab
-git clone --recursive https://github.com/orig74/DroneLab.git
+git clone --recursive https://github.com/orig74/DroneSimLab.git
 - Build Docker Images 
 The Docker images are in the dockers directory. In each directory, there is a build script that needs to be run. 
 The unreal_engine_4 is a special case please look at the next section. 
@@ -28,7 +28,7 @@ update the PROJECT_FILES_DIR in the file dockers/unreal_engine_4/run_image.sh th
 
 ### setup unreal engine Project and plugin (UE4Pyserver)
 - Create a project in unreal engine (inside docker container):
-> cd [DroneLab path]/dockers/unreal_engine_4 
+> cd [DroneSimLab path]/dockers/unreal_engine_4 
 > ./attach.sh 
 > cd /local/UnrealEngine 
 > ./Engine/Binaries/Linux/UE4Editor 
