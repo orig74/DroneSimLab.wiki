@@ -37,7 +37,8 @@ to run the demo:
 the first run also takes time, the PX4 SITL script is building the environment.
 
 ##killing the demo
-press ctrl-b d to exit the tmux enviroment
+press ctrl-b d to exit the tmux environment
 
 run:
+
     ./kill_demo.sh
