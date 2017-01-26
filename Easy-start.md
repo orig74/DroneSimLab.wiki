@@ -14,6 +14,7 @@ nothing spacial here:
     apt-get install tmux git
 
 ##clone & build
+
     git clone https://github.com/orig74/DroneSimLab.git
     cd DroneSimLab
 
@@ -35,3 +36,8 @@ to run the demo:
     ./runtmux_game_docker.sh
 the first run also takes time, the PX4 SITL script is building the environment.
 
+##killing the demo
+press ctrl-b d to exit the tmux enviroment
+
+run:
+    ./kill_demo.sh
