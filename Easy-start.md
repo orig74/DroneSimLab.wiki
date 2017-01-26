@@ -33,5 +33,5 @@ to run the demo:
 
     cd demos/px4_gazebo
     ./runtmux_game_docker.sh
-the first also takes time the PX4 SITL script is building the environment.
+the first run also takes time, the PX4 SITL script is building the environment.
 
