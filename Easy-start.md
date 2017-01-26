@@ -18,8 +18,8 @@ nothing spacial here:
     git clone https://github.com/orig74/DroneSimLab.git
     cd DroneSimLab
 
-You have two options with or without Unreal Engine 4 editor:
-to install with Unreal Engine 4 editor you will need a git account connected to epic games account
+You have two options with or without Unreal Engine 4 editor:  
+to install with Unreal Engine 4 editor you will need a GitHub account connected to epic games account
 [signup](https://github.com/EpicGames/Signup):
 after setting up the account just type:
 
