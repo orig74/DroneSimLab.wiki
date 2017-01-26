@@ -2,7 +2,7 @@
 make sure you have the following installations:
 
 ###Docker
-Docker engine with Docker privileges for normal user.
+Docker engine with Docker privileges for normal user [(instructions)](http://askubuntu.com/questions/477551/how-can-i-use-docker-without-sudo).
 You can check your Docker installation by running:
 
     docker version
