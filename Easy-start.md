@@ -20,12 +20,13 @@ nothing spacial here:
 
 You have two options with or without Unreal Engine 4 editor:  
 to install with Unreal Engine 4 editor you will need a GitHub account connected to epic games account
-[signup](https://github.com/EpicGames/Signup):
+[(instructions)](https://github.com/EpicGames/Signup).
+
 after setting up the account just type:
 
     ./build.py
 
-to skip the Unreal Engine 4 installation (you can do it later):
+to skip the Unreal Engine 4 installation (you can always install it later):
 
     ./build.py --skip_ue4_editor
 The build process takes time, it build docker images....
