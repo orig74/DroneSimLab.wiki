@@ -10,6 +10,8 @@ for ubuntu:
 > apt-get install tmux docker.io 
 
 ### setup
+First take a look at the Easy [start Page](wiki/Easy-start).
+
 - Clone DronLab
 git clone --recursive https://github.com/orig74/DroneSimLab.git
 - Build Docker Images 
