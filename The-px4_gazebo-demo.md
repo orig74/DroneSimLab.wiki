@@ -1,18 +1,24 @@
 ## Prerequisites
-- Basically, the relevant docker images should be built.  
-- tmux
+- Basically, the relevant docker images should be built. please take a look at the [Easy start](https://github.com/orig74/DroneSimLab/wiki/Easy-start page) page. 
 
 ## How to run
->> cd demos/px4_gazebo  
->> ./runtmux_full_docker.sh  
+    cd demos/px4_gazebo  
 
-Press Play in the unreal engine editor  
-Goto the tmux main window and press ENTER (in tmux pane 0)  
-Goto to the unreal engine editor (the unreal engine needs to be in focus during the simulation)  
+if you want it to work with the demo game (easier):  
 
-Here is a link to the youtube video to see how it is done:
+    ./runtmux_game_docker.sh  
+
+or if you want it to work with unreal engine 4 editor:  
+
+    ./runtmux_full_docker.sh  
+
+
+Here is a link to the youtube video to see how it is done using the unreal engine 4 editor:
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/uSEW7nmyeJs/0.jpg)](https://www.youtube.com/watch?v=uSEW7nmyeJs)
+
+Here is a link to the youtube video to see how it is done using stand alone game:
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/OCSKiNByFOY/0.jpg)](https://www.youtube.com/watch?v=OCSKiNByFOY)
 
 ## The simulation window 
 The simulation window is a tmux in tmux windows.  
@@ -29,3 +35,15 @@ It contain the following panes to see thair number press: ctrl-a q
 4 - running gazebo simulation of the quad copter  
 5 - running roscore  
 6 - running mavros  
+
+## running custom ROS code
+### Setting a new catkin_ws 
+    cd [DroneSimLabPath]/dockers/ros_image_indigo/
+
+    mkdir -p ./catkin_ws/src
+    cd ./catkin_ws/src
+    catkin_init_workspace
+    cd ..
+    catkin_make
+    cd src
+cp -a /DroneLab/ros/catkin_ws/src/control_test .
