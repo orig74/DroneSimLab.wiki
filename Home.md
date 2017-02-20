@@ -8,10 +8,15 @@ oga13@uclive.ac.nz
 ### prerequisites
 - git, tmux, docker > 1.9, Nvidia card!  
 for ubuntu:  
-> apt-get install tmux docker.io 
+
+    >> apt-get install tmux docker.io
+
+ 
+- You should probably get familiar with docker and tmux environment
+ a good place to start is [Docker getstarted page](https://docs.docker.com/engine/getstarted/) and [Tmux Guide](http://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/)
 
 ### setup
-First take a look at the Easy [start Page](wiki/Easy-start). Then continue for more advanced usage.
+First, take a look at the Easy [start Page](wiki/Easy-start). Then continue for more advanced usage.
 
 ### Setup UnrealEngine
 - To compile the unreal engine you will need a git access to the Unreal engine. Please open an account. the build script will try to access the unreal engine git repository
