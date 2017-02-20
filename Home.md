@@ -1,5 +1,6 @@
 Welcome to the DroneSimLab wiki!
-This Wiki Is Under Construction....
+This Wiki Is updated continuously.
+ 
 ### need help? / want to help?
 contact me: 
 oga13@uclive.ac.nz
