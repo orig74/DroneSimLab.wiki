@@ -10,14 +10,7 @@ for ubuntu:
 > apt-get install tmux docker.io 
 
 ### setup
-First take a look at the Easy [start Page](wiki/Easy-start).
-
-- Clone DronLab
-git clone --recursive https://github.com/orig74/DroneSimLab.git
-- Build Docker Images 
-The Docker images are in the dockers directory. In each directory, there is a build script that needs to be run. 
-The unreal_engine_4 is a special case please look at the next section. 
-In the file run_image.sh and run_instance.sh change PROJECT_FILES_DIR to the path of your unreal engine projects
+First take a look at the Easy [start Page](wiki/Easy-start). Then continue for more advanced usage.
 
 ### Setup UnrealEngine
 - To compile the unreal engine you will need a git access to the Unreal engine. Please open an account. the build script will try to access the unreal engine git repository
