@@ -14,6 +14,9 @@ update the PROJECT_FILES_DIR in the file dockers/unreal_engine_4/run_image.sh th
 for the kite demo assets, I used Windows machine to download the kite demo assets and the copied the directory to the Content directory in the project.
 
 ### Setup Objects inside
+These settings are ment to be compatible with the existing unreal_proxy.py (you can change the proxy or add your own)
+demos/unreal_proxies/two_drones/unreal_proxy.py
+
 - LOD set level of details to be always 0!! Otherwise, the scene is changing during different views. It is good for performance is games but bad for research.
 - For some reason I had to scale the ScreenCapture2D to 1x1x1 otherwise it didn't cast shadows correctly  
 - In the Directional light setting "Dynamic shadow distance stationary" to 20000 otherwise dynamic shadows were not cast  
