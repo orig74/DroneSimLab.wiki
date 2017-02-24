@@ -27,29 +27,6 @@ update the PROJECT_FILES_DIR in the file dockers/unreal_engine_4/run_image.sh th
 
 (the unreal docker image is the only image that keeps the container after exiting.) 
 
-### setup unreal engine Project and plugin (UE4Pyserver)
-- Create a project in unreal engine (inside docker container):
-> cd [DroneSimLab path]/dockers/unreal_engine_4 
-> ./attach.sh 
-> cd /local/UnrealEngine 
-> ./Engine/Binaries/Linux/UE4Editor 
-- Create a project under /project_files/[YOUR PROJECT NAME] (project_files is the directory shared by docker) 
-- Add an empty c++ class so the project will be a code project 
-- Close the project 
-- In the project dir, create Plugins dir e.g.  
-> mkdir /project_files/[YOUR PROJECT NAME]/Plugins   
-- Clone UE4PyServer to that dir  
-> cd /project_files/[YOUR PROJECT NAME]/Plugins  
-> git clone https://github.com/orig74/UE4PyServer.git  
-- Enable the Plugin (if it is not enabled meanning you dont see a PyServer Button):  
-Goto Edit->Plugins  
-under the plugins pane chose Project->Other  
-You will see the PyServer, plugin check the Enabled checkbox  
-Close the window  
-Click on the PyServer Button  
-
-if all goes well you should see a PyServer button in the toolbar and a PyServerTickActor in the World outliner pane:  
-![](https://github.com/orig74/wiki_data/blob/master/drone_lab/plugin_setup.png?raw=true)
 
 
 ### Adding KiteDemo Assets (or any other assets) in unreal engine 4 
