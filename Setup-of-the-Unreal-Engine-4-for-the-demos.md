@@ -1,3 +1,5 @@
+This page explains how to setup a project in the unreal engine 4 to communicate with DroneSimLab.
+
 - To compile the unreal engine you will need a git access to the Unreal engine. Please open an account. the build script will try to access the unreal engine git repository
 
 - after successfully building the unreal docker image you will need to run the image:  
