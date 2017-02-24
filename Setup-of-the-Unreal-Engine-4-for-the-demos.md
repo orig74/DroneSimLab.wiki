@@ -34,8 +34,9 @@ These are my settings for working SceneCapture2D
 
 ### Additional settings for the px4_gazebo: 
 For the purpose of running the px4_gazebo demo and for the other later demos, these are the following setting I have made.
-![](https://github.com/orig74/wiki_data/blob/master/drone_lab/world_outliner.png?raw=true)
 
+
+![](https://github.com/orig74/wiki_data/blob/master/drone_lab/world_outliner.png?raw=true)
 ![](https://github.com/orig74/wiki_data/blob/master/drone_lab/scenecapture2d_depth.png?raw=true)
 ![](https://github.com/orig74/wiki_data/blob/master/drone_lab/scenecapture2d_down.png?raw=true)
 ![](https://github.com/orig74/wiki_data/blob/master/drone_lab/content_browser.png?raw=true)
