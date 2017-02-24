@@ -11,12 +11,12 @@ update the PROJECT_FILES_DIR in the file dockers/unreal_engine_4/run_image.sh th
 
 
 ### Adding KiteDemo Assets (or any other assets) in unreal engine 4 
-for the kite demo assets, I used Windows machine to download the kitedemo assets and the compiled the directory to the Content directory in the project.
+for the kite demo assets, I used Windows machine to download the kite demo assets and the copied the directory to the Content directory in the project.
 
 ### Setup Objects inside
 - LOD set level of details to be always 0!! Otherwise, the scene is changing during different views. It is good for performance is games but bad for research.
 - For some reason I had to scale the ScreenCapture2D to 1x1x1 otherwise it didn't cast shadows correctly  
-- In the Directional light setting "Dynamic shadow distance stationary" to 20000 other wise dynamic shadows were not cast  
+- In the Directional light setting "Dynamic shadow distance stationary" to 20000 otherwise dynamic shadows were not cast  
 
 ### running the demos
 In the directory demos, there are running scripts for each demonstration. Currently, the px4_gazebo and two_drones are currently maintained. The running scripts are called run_tmux***.sh at the beginning of the scripts configure the PROJECT_NAME 
