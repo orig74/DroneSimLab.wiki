@@ -1,6 +1,6 @@
 ## Prerequisites
 - You should probably get familiar with docker and tmux environment
- a good place to start is [Docker getstarted page](https://docs.docker.com/engine/getstarted/) and [Tmux Guide](http://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/)
+ a good place to start is [Docker get started page](https://docs.docker.com/engine/getstarted/) and [Tmux Guide](http://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/)
 - Basically, the relevant docker images should be built. please take a look at the [Easy start](https://github.com/orig74/DroneSimLab/wiki/Easy-start page) page. 
 
 ## How to run
@@ -45,7 +45,7 @@ It contain the following panes to see thair number press: ctrl-a q
     cd [Your installation of DroneSimLabPath]/dockers/ros_image_indigo/
     ./run_image.sh
 
-  you ar now supposed to be in a docker container (if the container exist kill it using docker ps and rm commands) 
+  you are now supposed to be in a docker container (if the container exist kill it using docker ps and rm commands) 
 
     cd /DroneLab
     mkdir -p shared/catkin_ws/src
