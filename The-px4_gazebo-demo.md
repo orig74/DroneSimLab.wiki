@@ -50,7 +50,7 @@ It contain the following panes to see thair number press: ctrl-a q
     cd /DroneLab
     mkdir -p shared/catkin_ws/src
     cd shared/catkin_ws/src
-    catkin_init_workspace run_rosmain.sh
+    catkin_init_workspace 
     exit
 
 The DroneSimLab dir is shared between the host and the container so you can edit and copy files in the host environment. (the shared lib inside DroneSimLab is not tracked by DroneSimLab git revision control)
