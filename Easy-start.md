@@ -43,3 +43,7 @@ press ctrl-b d to exit the tmux environment
 run:
 
     ./kill_demo.sh
+
+###known issues:
+
+please take a look at the open issues that might effect the first run of the script.
