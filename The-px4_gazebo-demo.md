@@ -81,5 +81,13 @@ ROS_MAIN_SCRIPT=/DroneLab/demos/px4_gazebo/run_rosmain.sh
 you can look at my run_rosmain.sh file as a reference. In my case, I am launching an image_view (line 3) sending play commands to the UE4 editor using xdotool to start the play mode (if you are using the stand alone game ignore it). and running my demo package in line 7.
 
 
+### some considerations:
+when running python3 scripts make sure to define the right PYTHONPATH variable e.g.:
+
+    export PYTHONPATH=/usr/local/lib/python3.5/dist-packages
+
+(I had some problems when trying to import cv2 it finds the /opt/ros/kinetics..../cv2.so)
+
+
 
 
