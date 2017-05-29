@@ -1,19 +1,19 @@
-##Before you begin
+##  Before you begin
 make sure you have the following installations:
 
-###Docker
+###  Docker
 Docker engine with Docker privileges for normal user [(instructions)](http://askubuntu.com/questions/477551/how-can-i-use-docker-without-sudo).
 You can check your Docker installation by running:
 
     docker version
     docker images
 
-###tmux and git
+###  tmux and git
 nothing spacial here:
 
     apt-get install tmux git
 
-##clone & build
+##  clone & build
 
     git clone https://github.com/orig74/DroneSimLab.git
     cd DroneSimLab
@@ -58,13 +58,13 @@ to run the demo:
     ./runtmux_game_docker.sh
 the first run also takes time, the PX4 SITL script is building the environment.
 
-##killing the demo
+##  killing the demo
 press ctrl-b d to exit the tmux environment
 
 run:
 
     ./kill_demo.sh
 
-###known issues:
+###  known issues:
 
 please take a look at the open issues that might effect the first run of the script.
