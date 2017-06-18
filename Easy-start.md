@@ -9,7 +9,7 @@ You can check your Docker installation by running:
     docker images
 
 ###  tmux and git
-nothing spacial here:
+nothing special here:
 
     apt-get install tmux git
 
@@ -36,7 +36,7 @@ The build process takes time, it build docker images....
 run:
     docker images
 you should see in the REPOSITORY column the following images:  
-ros_image_kinetic, unreal_engine_4 (if you didn't skeep the unreal engine installation) , python3_dev, ros_image_indigo, sitl_image.  
+ros_image_kinetic, unreal_engine_4 (if you didn't skip the unreal engine installation) , python3_dev, ros_image_indigo, sitl_image.  
 the output shuld be something like this:
 ```
 REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
@@ -67,4 +67,4 @@ run:
 
 ###  known issues:
 
-please take a look at the open issues that might effect the first run of the script.
+please take a look at the open issues that might affect the first run of the script.
