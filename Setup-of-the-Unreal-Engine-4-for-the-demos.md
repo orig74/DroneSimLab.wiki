@@ -1,10 +1,18 @@
 This page explains how to setup a project in the Unreal Engine 4 Editor to communicate with DroneSimLab.
 
-- To compile the unreal engine you will need a git access to the Unreal engine. Please open an account. the build script will try to access the unreal engine git repository
+- To compile the unreal engine you will need a git access to the Unreal engine. Please open an account. The build script will try to access the unreal engine git repository
 
-- after successfully building the unreal docker image you will need to run the image:  
-update the PROJECT_FILES_DIR in the file dockers/unreal_engine_4/run_image.sh this is the path where you unreal engine projects will be (if this path does not exist yet, please create it).  
-> ./run_image.sh
+- after successfully building the unreal docker image you will need to run the image.  
+You will also need to create a directory of unreal image projects. This is the path where you unreal engine projects will be (if this path does not exist yet, please create it). You can do it by writing something like this in the shell.
+
+```bash
+    > cd  dockers/unreal_engine_4/
+    > mkdir my_ue4_projects #or any other unreal engine project directory
+    > export PROJECT_FILES_DIR=my_ue4_projects #or any other unreal engine project directory
+    > ./run_image.sh # or ./attach.h if already running
+```
+
+- If you are running the unreal engine for the first time, you will need to create a new project and save it in the /project_files directory. This directory is inside the Docker environment and is pointing to your my_ue4_projects directory.
 
 (the unreal docker image is the only image that keeps the container after exiting.) 
 
@@ -47,7 +55,7 @@ Important! Set the property of the Details->Transform to Mobility
 
 under the modes tab search for Scene Capture 2D. 
 - Drag it to the viewport window near the Parot Drone
-- Under World Outliner Tab Drag the SceneCapture2D2 to be under the parrot_drone actor. (it is importent that the camera coordinates will be relative to the drone!)
+- Under World Outliner Tab Drag the SceneCapture2D2 to be under the parrot_drone actor. (It is important that the camera coordinates will be relative to the drone!)
 - Select The SceneCapture2D object
 - Scale The Camera to a smaller size in the Details Tab under Transform.
 - Under Details SceneCapture Select Create New Asset: Render Target 
@@ -61,7 +69,7 @@ These are my settings for working SceneCapture2D
 ![](https://github.com/orig74/wiki_data/blob/master/drone_lab/scene_capture_2d_settings?raw=true)
 
 ### Additional settings for the px4_gazebo: 
-For the purpose of running the px4_gazebo demo and for the other later demos, these are the following setting I have made.
+To run the px4_gazebo demo and for the other later demos, these are the following setting I have made.
 
 
 ![](https://github.com/orig74/wiki_data/blob/master/drone_lab/world_outliner.png?raw=true)
