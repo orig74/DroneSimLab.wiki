@@ -9,10 +9,25 @@ You will also need to create a directory of unreal image projects. This is the p
     > cd  dockers/unreal_engine_4/
     > mkdir my_ue4_projects #or any other unreal engine project directory
     > export PROJECT_FILES_DIR=my_ue4_projects #or any other unreal engine project directory
-    > ./run_image.sh # or ./attach.h if already running
+    > ./run_image.sh # or ./attach.sh if already running
 ```
 
 - If you are running the unreal engine for the first time, you will need to create a new project and save it in the /project_files directory. This directory is inside the Docker environment and is pointing to your my_ue4_projects directory.
+
+To run the unreal engine for the first time inside the container (meanning after running ./run_image.sh ori ./attach.sh) run:
+```bash
+    > cd /local/UnrealEngine
+    > Engine/Binaries/Linux/UE4Editor -nocore
+```
+
+If you already have a project ready for DroneSimLab navigate to the project directory and run the run.sh script for example:
+```bash
+    > cd /project_files/myproject
+    > ./run.sh
+```
+
+
+
 
 (the unreal docker image is the only image that keeps the container after exiting.) 
 
