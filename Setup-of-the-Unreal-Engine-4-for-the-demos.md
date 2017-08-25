@@ -21,10 +21,18 @@ To run the unreal engine for the first time inside the container (meanning after
 ```
 
 follow the instructions in [unreal python bridge](https://github.com/orig74/UE4PyhtonBridge/wiki)
-to install the python bridge for your project.
+to install the python bridge for your project. Especially you will need to edit set_ue4_bridge.sh script.
+The script set_ue4_bridge.sh is a demo script and you should edit it to fit your settings. Change it to fit you Unreal engine path. Pay attention you should run this script from the Unreal docker machine.  e.g., the project path should look like something like this:
+
+/project_files/\<my unreal project\>/
+
+and the Unreal path should be: /local/UnrealEngine, which is the guest machine installation of the Unreal engine. 
 
 
-If you already have a project ready for DroneSimLab navigate to the project directory and run the run.sh script for example:
+
+
+
+If you already have a project ready for DroneSimLab navigate to the project directory (in the guest machine) and run the run.sh script for example:
 ```bash
     > cd /project_files/myproject
     > ./run.sh
