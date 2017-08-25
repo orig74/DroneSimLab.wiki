@@ -21,7 +21,7 @@ To run the unreal engine for the first time inside the container (meanning after
 ```
 
 follow the instructions in [unreal python bridge](https://github.com/orig74/UE4PyhtonBridge/wiki)
-to install the python bridge in your project.
+to install the python bridge for your project.
 
 
 If you already have a project ready for DroneSimLab navigate to the project directory and run the run.sh script for example:
