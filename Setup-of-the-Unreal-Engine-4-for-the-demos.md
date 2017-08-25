@@ -1,6 +1,6 @@
 This page explains how to setup a project in the Unreal Engine 4 Editor to communicate with DroneSimLab.
 
-- To compile the unreal engine you will need a git access to the Unreal engine. Please open an account. The build script will try to access the unreal engine git repository
+- To compile the unreal engine, you will need a git access to the Unreal engine. Please open an account. The build script will try to access the unreal engine git repository
 
 - after successfully building the unreal docker image you will need to run the image.  
 You will also need to create a directory of unreal image projects. This is the path where you unreal engine projects will be (if this path does not exist yet, please create it). You can do it by writing something like this in the shell.
@@ -20,6 +20,10 @@ To run the unreal engine for the first time inside the container (meanning after
     > Engine/Binaries/Linux/UE4Editor -nocore
 ```
 
+follow the instructions in [unreal python bridge](https://github.com/orig74/UE4PyhtonBridge/wiki)
+to install the python bridge in your project.
+
+
 If you already have a project ready for DroneSimLab navigate to the project directory and run the run.sh script for example:
 ```bash
     > cd /project_files/myproject
@@ -34,7 +38,7 @@ If you already have a project ready for DroneSimLab navigate to the project dire
 
 
 ### Adding KiteDemo Assets (or any other assets) in unreal engine 4 
-for the kite demo assets, I used Windows machine to download the kite demo assets and the copied the directory to the Content directory in the project.
+for the kite demo assets, I used Windows machine to download the kite demo assets, and the copied the directory to the Content directory in the project.
 
 ### Setup Objects inside
 These settings are ment to be compatible with the existing unreal_proxy.py (you can change the proxy or add your own)
