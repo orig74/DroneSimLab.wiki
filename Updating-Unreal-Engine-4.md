@@ -1,4 +1,4 @@
-To update unreal engine 4:  
+To update unreal engine 4 to the latest release version:  
 
 ```
 cd  <your dronesimlab path>/dockers/unreal_engine_4  
