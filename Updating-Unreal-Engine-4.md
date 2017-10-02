@@ -6,6 +6,5 @@ rm ure4.tgzgit strash
 cd  UnrealEngine
 git checkout -- .
 git pull
-cd ..
-../build
-```
+cd <your dronesimlab path>
+./build.py
