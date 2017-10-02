@@ -9,3 +9,10 @@ git pull
 cd <your dronesimlab path>
 docker rmi unreal_engine_4
 ./build.py
+```
+
+if the build fails run it again with 
+
+```
+cd dockers/unreal_engine_4 && ../build --nocache
+```
