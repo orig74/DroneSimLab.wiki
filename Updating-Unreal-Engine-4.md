@@ -7,4 +7,5 @@ cd  UnrealEngine
 git checkout -- .
 git pull
 cd <your dronesimlab path>
+docker rmi unreal_engine_4
 ./build.py
