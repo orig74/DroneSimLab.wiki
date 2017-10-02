@@ -2,7 +2,7 @@ To update unreal engine 4 to the latest release version:
 
 ```
 cd  <your dronesimlab path>/dockers/unreal_engine_4  
-rm ure4.tgzgit strash
+rm ure4.tgz
 cd  UnrealEngine
 git checkout -- .
 git pull
