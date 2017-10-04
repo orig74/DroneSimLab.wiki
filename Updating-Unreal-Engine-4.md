@@ -19,7 +19,7 @@ Running the new image:
 
 ```
 cd <your dronesimlab path>/dockers/unreal_engine_4
-./run_image.sh
+PROJECT_FILES_DIR=<your host project file dir (absolute path)> ./run_image.sh
 exit
 ```
 
