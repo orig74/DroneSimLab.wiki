@@ -15,6 +15,7 @@ nothing special here:
 ### get the latest Nvidia driver
 It is recommended to install the latest Nvidia driver so run the following:
 ```sudo add-apt-repository ppa:graphics-drivers
+sudo add-apt-repository ppa:graphics-drivers
 sudo apt-get update
 sudo apt-get install nvidia-latest
 ```
