@@ -1,6 +1,6 @@
-##unde construction
+## under construction...
 
-#setup
+### setup
 ```
 cd <DronSimLab path>/docker/ros_image_kinetic 
 ./run_image.sh
