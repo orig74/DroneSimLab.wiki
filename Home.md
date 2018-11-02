@@ -6,9 +6,16 @@ contact me:
 oga13@uclive.ac.nz
 
 ### prerequisites
-- git, tmux, docker > 1.9, Nvidia card!  
-for ubuntu:  
+#### hardware
+- Nvidia card >1060 
+- 16GB ram
 
+#### Software/OS
+- ubuntu/Mint
+- git, tmux, docker > 1.9  
+
+####
+To install the prerequisites for ubuntu run the folowing command on shell:  
     >> apt-get install tmux docker.io git
 
  
