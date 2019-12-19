@@ -38,7 +38,7 @@ to skip the Unreal Engine 4 installation (you can always install it later):
     ./build.py --skip_ue4_editor
 The build process takes time, it build docker images....
 
-##checking the installation
+## checking the installation
 
 run:
     docker images
