@@ -23,3 +23,24 @@ Remove the semicolon ";" from the beginning of the line
 ; +TargetedRHIs=GLSL_430
 
 and uncomment it.
+
+
+
+### compiling the project
+I was unable to add c++ classes to the editor and the only thing that worked was 
+to download (inside the unreal docker) vscode use it for the compilation
+
+copy the right link from  [https://code.visualstudio.com/download](https://code.visualstudio.com/download)
+```
+wget -o out.deb https://go.microsoft.com/fwlink/?LinkID=760868
+sudo dpkg -i out.deb
+sudo apt install ./out.deb
+sudo apt --fix-broken install
+```
+
+then:
+
+1. run vscode 
+2. open the vscode workspace from the Ocean2 unreal project.
+3. hit ctrl-shift-b
+4. choose Ocean2Editor Linux Development Build Ocean2
