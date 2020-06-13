@@ -50,10 +50,10 @@ then:
 In order to get symbols in the game file I had to do the following:
 1. in UE4Editor project settings mark "Include Debug files"
 2. pack the game for Linux
-3. add symbols to the binary file
+3. add symbols to the binary file (using eu-unstrip from elfutils)
 ```
-Ocean2/Binaries/Linux$ eu-unstrip -o Ocen2.un Ocean2 Ocean2.debug
-Ocean2/Binaries/Linux$ mv Ocean2.debug Ocean2
+Ocean2/Binaries/Linux$ eu-unstrip -o Ocean2.un Ocean2 Ocean2.debug
+Ocean2/Binaries/Linux$ mv Ocean2.un Ocean2
 ```
 
 ```
