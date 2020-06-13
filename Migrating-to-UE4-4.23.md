@@ -44,3 +44,16 @@ then:
 2. open the vscode workspace from the Ocean2 unreal project.
 3. hit ctrl-shift-b
 4. choose Ocean2Editor Linux Development Build Ocean2
+
+
+### build pack game
+In order to get symbols in the game file I had to do the following:
+1. in UE4Editor project settings mark "Include Debug files"
+2. pack the game for Linux
+3. add symbols to the binary file
+```
+Ocean2/Binaries/Linux$ eu-unstrip -o Ocen2.un Ocean2 Ocean2.debug
+Ocean2/Binaries/Linux$ mv Ocean2.debug Ocean2
+```
+
+```
