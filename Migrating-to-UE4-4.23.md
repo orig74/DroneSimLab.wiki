@@ -45,6 +45,9 @@ then:
 3. hit ctrl-shift-b
 4. choose Ocean2Editor Linux Development Build Ocean2
 
+if you get errors regarding setting version open the files and comment out:
+DefaultBuildSettings = BuildSettingsVersion.V2;
+
 
 ### build pack game
 In order to get symbols in the game file I had to do the following:
