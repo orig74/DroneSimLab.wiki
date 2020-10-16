@@ -32,7 +32,7 @@ to download (inside the unreal docker) vscode use it for the compilation
 
 copy the right link from  [https://code.visualstudio.com/download](https://code.visualstudio.com/download)
 ```
-wget -o out.deb https://go.microsoft.com/fwlink/?LinkID=760868
+wget -O out.deb https://go.microsoft.com/fwlink/?LinkID=760868
 sudo dpkg -i out.deb
 sudo apt install ./out.deb
 sudo apt --fix-broken install
