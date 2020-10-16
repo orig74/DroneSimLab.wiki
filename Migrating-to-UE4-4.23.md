@@ -40,7 +40,7 @@ sudo apt --fix-broken install
 
 then:
 
-1. run vscode 
+1. run vscode (by typing code not vscode)
 2. open the vscode workspace from the Ocean2 unreal project.
 3. hit ctrl-shift-b
 4. choose Ocean2Editor Linux Development Build Ocean2
