@@ -2,11 +2,11 @@
 I was unable to add c++ classes to the editor and the only thing that worked was 
 to download (inside the unreal docker) vscode use it for the compilation
 
-copy the right link from  [https://code.visualstudio.com/download](https://code.visualstudio.com/download)
+download from  [https://code.visualstudio.com/download](https://code.visualstudio.com/download)
 ```
-wget -O out.deb https://go.microsoft.com/fwlink/?LinkID=760868
-sudo dpkg -i out.deb
-sudo apt install ./out.deb
+copy to container using the shared library project_files
+sudo dpkg -i vscode.deb
+sudo apt install ./vscode.deb
 sudo apt --fix-broken install
 ```
 
