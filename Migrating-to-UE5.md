@@ -13,6 +13,8 @@ sudo apt --fix-broken install
 ```
 Engine/Build/BatchFiles/Linux/Build.sh Ocean3 Linux Development /project_files/Ocean3/Ocean3.uproject -waitmutex
 ```
+
+names of actors are referenced by ID, you can find the id by hovering on the actor and see the tooltip
 then:
 
 1. run vscode (by typing `code --no-sandbox` not vscode)
