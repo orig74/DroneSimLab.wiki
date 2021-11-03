@@ -9,7 +9,10 @@ sudo dpkg -i vscode.deb
 sudo apt install ./vscode.deb
 sudo apt --fix-broken install
 ```
-
+### compiling the project -update (found the right command line tool).
+```
+Engine/Build/BatchFiles/Linux/Build.sh Ocean3 Linux Development /project_files/Ocean3/Ocean3.uproject -waitmutex
+```
 then:
 
 1. run vscode (by typing `code --no-sandbox` not vscode)
